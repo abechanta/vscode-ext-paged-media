@@ -504,7 +504,7 @@
 		"markdown-it-multimd-table": "^4.2.3",
 		"markdown-it-ruby": "^0.1.1",
 		"markdown-it-toc-done-right": "^4.2.0",
-		"node-html-parser": "^6.1.13",
+		"node-html-parser": "^9.0.22",
 		"pagedjs": "^0.4.3",
 		"pagedjs-cli": "^0.4.3"
 	},
